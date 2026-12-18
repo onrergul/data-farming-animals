@@ -1,3 +1,5 @@
+# pylint: disable=too-few-public-methods
+
 """This module defines the base class for farm animals."""
 
 
